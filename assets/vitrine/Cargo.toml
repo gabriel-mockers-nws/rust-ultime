@@ -1,0 +1,14 @@
+[package]
+name = "vitrine"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[dependencies]
+eframe = "0.38"
+
+[profile.release]
+lto = true
+strip = true
+
+[workspace]
